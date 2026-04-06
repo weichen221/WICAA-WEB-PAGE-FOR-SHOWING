@@ -11,6 +11,17 @@ interface SurveyQuestion {
 
 const surveyQuestions: SurveyQuestion[] = [
   {
+    id: "age_range",
+    question: "What is your age range?",
+    type: "radio",
+    options: [
+      "18-25",
+      "26-37",
+      "38-50",
+      "51+",
+    ],
+  },
+  {
     id: "housing_quality",
     question: "How would you rate the quality of housing in Arbourthorne?",
     type: "radio",

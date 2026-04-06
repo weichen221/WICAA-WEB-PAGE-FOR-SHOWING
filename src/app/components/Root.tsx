@@ -1,7 +1,7 @@
 import { Outlet, Link, useLocation } from "react-router";
 import { Home, ClipboardList, BarChart3, Menu, X } from "lucide-react";
 import { useState } from "react";
-import logoImage from 'figma:asset/c6789ea0e958b8f2913ba3329bde83fec841ae94.png';
+import logoImage from "../../assets/c6789ea0e958b8f2913ba3329bde83fec841ae94.png";
 
 export default function Root() {
   const location = useLocation();

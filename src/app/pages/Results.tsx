@@ -225,13 +225,25 @@ export default function Results() {
         <h2 className="mb-4 flex items-center gap-2" style={{ color: '#5C3D2E' }}>
           📊 Main Community Issues
         </h2>
-        <ResponsiveContainer width="100%" height={280}>
-          <BarChart data={issuesData} layout="horizontal">
+        <ResponsiveContainer width="100%" height={320}>
+          <BarChart data={issuesData} margin={{ top: 10, right: 20, left: 0, bottom: 40 }}>
             <CartesianGrid strokeDasharray="3 3" stroke="#E5E7EB" />
-            <XAxis type="number" tick={{ fontSize: 12, fill: '#5C3D2E' }} />
-            <YAxis dataKey="name" type="category" width={90} tick={{ fontSize: 11, fill: '#5C3D2E' }} />
+            <XAxis
+              dataKey="name"
+              type="category"
+              tick={{ fontSize: 12, fill: '#5C3D2E' }}
+              interval={0}
+              angle={-25}
+              textAnchor="end"
+              height={70}
+            />
+            <YAxis
+              tick={{ fontSize: 12, fill: '#5C3D2E' }}
+              domain={[0, 'dataMax + 10']}
+              allowDecimals={false}
+            />
             <Tooltip contentStyle={{ backgroundColor: '#FFF8E7', border: '2px solid #F4B41A', borderRadius: '8px' }} />
-            <Bar dataKey="value" fill="#C88A10" radius={[0, 8, 8, 0]} />
+            <Bar dataKey="value" fill="#C88A10" radius={[8, 8, 0, 0]} barSize={28} />
           </BarChart>
         </ResponsiveContainer>
       </motion.div>
